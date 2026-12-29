@@ -4,4 +4,4 @@ def sum(*args):
          sum += i  
     print(sum)
     
-sum(10,20,30):
+sum(10,20,30)
